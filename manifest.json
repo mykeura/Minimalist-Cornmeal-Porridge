@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Cornmeal Porridge",
-  "description": "Minimalist Cornmeal Porridge by mykeura",
+  "description": "A minimal Chrome theme: golden frame, cream surfaces, black text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
