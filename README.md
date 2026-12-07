@@ -4,7 +4,7 @@ A minimal Chrome theme in a warm, golden palette, by Miguel Euraque.
 
 A warm golden frame, a pale cream toolbar and new tab page, and black text for contrast. It is the soft corn-yellow of cooked cornmeal porridge, kept bright but not glaring.
 
-![Minimalist Cornmeal Porridge Theme Preview](images/preview.png)
+![Minimalist Cornmeal Porridge Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
